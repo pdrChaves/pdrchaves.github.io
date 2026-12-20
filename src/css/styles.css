@@ -234,8 +234,12 @@ a:hover { opacity: 0.7; }
 
 /* Carrossel de certificados — duas linhas, auto-rotativo lento */
 .certs-wrapper {
+  /* quanto o card sobe no hover; o padding-top reserva esse espaco
+     para o overflow: hidden nao cortar a borda da primeira linha */
+  --cert-lift: 2px;
   position: relative;
   margin: 8px 0 16px;
+  padding-top: var(--cert-lift);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -306,7 +310,7 @@ a:hover { opacity: 0.7; }
 .cert-card:focus-visible {
   border-color: var(--accent);
   background: rgba(125, 216, 125, 0.05);
-  transform: translateY(-2px);
+  transform: translateY(calc(-1 * var(--cert-lift)));
   opacity: 1;
 }
 
