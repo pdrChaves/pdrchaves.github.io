@@ -504,6 +504,7 @@ a:hover { opacity: 0.7; }
 }
 
 .job-running { color: var(--accent); }
+.job-done { color: var(--dim); }
 
 .project-desc {
   color: var(--fg);
